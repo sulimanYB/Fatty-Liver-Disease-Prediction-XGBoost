@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+.env
+
+# VS Code settings
+.vscode/
+
+# Raw NHANES datasets
+data/raw/*.xpt
+
+# Temporary and system files
+*.tmp
+.DS_Store
+Thumbs.db
